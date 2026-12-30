@@ -29295,11 +29295,11 @@
       "English KB remains unchanged. Banking USD amounts, financial rules and source clocks remain unchanged. Identity locale is the target language variety."
     ]
   },
-  "localization_map_sha256": "8396266852ba4b1ee4cd41f813c1240de34b7ef4dea0cb678fd290bfad2493e6",
+  "localization_map_sha256": "6d1d5681db6b05786ddf422bae7d88873649d710733a0fd1661f16d4cf310c83",
   "source_document_sha256": {
     "database": "a599015476a099e869131d790bede3f537a596ad16073999d0c13d66b553caf5",
     "tasks": "27276f76c2e605accf6009b6d9652af40e46c614d37b5b216d966425dfb1b14b",
-    "dependency:english_knowledge": "5ee4def65430e90ff0231a158b0cac8d78bb1976cae0707ac8cafeb0520573fc",
+    "dependency:english_knowledge": "379d467199d66b2e67b4acc8697cd8077e364e9165886ef5c4b53e370be366c2",
     "dependency:policy:agentic_search.md": "49047c7c48cc27dc869355926324b2acc3a3b8004add703af96cd62a60b51128",
     "dependency:policy:agentic_search_write.md": "7289767bd97bc6b71c179e1887508038de8637ecc3fd4246bda08309a8bbf96d",
     "dependency:policy:all_tools.md": "f7944956a2c463d9a5c5477a44e44e785acf0b6835b9d438bb091dd249da5e81",
@@ -29807,7 +29807,7 @@
   "caller_roles": null,
   "caller_identities": [],
   "airport_catalog_sha256": null,
-  "knowledge_base_sha256": "5ee4def65430e90ff0231a158b0cac8d78bb1976cae0707ac8cafeb0520573fc",
+  "knowledge_base_sha256": "379d467199d66b2e67b4acc8697cd8077e364e9165886ef5c4b53e370be366c2",
   "knowledge_document_overrides": {
     "doc_bank_accounts_bank_accounts_(general)_018": {
       "id": "doc_bank_accounts_bank_accounts_(general)_018",
@@ -29837,7 +29837,7 @@
     "doc_credit_cards_ecocard_004": {
       "id": "doc_credit_cards_ecocard_004",
       "title": "EcoCard: Exceptions and Exclusions",
-      "content": "## What is excluded from the higher sustainability points rate on EcoCard\n\nThe following specific merchants do NOT earn the higher sustainability points rate ($5.00 points per dollar) and instead earn the standard rate ($1.00 point per dollar):\n\n### General Retailers (even for eco-friendly product purchases)\n- 天虹百货\n- 绿循生活集 (eco collection sold by 天虹百货)\n- Walmart\n- 京东\n\n### Thrift and Resale Markets\n- 只二二手时尚\n\n### Note on EV Charging\nEV charging only qualifies for green rewards when using one of our 3 certified partner charging networks: 特斯拉超级充电站, ChargePoint, or EVgo. Charging at any other network does not qualify.\n\n## Clarifications and tips\n- EcoCard purchases at the retailers listed above earn the standard rate of $1.00 point per dollar, not the higher $5.00 points per dollar.\n- The exclusion applies to all purchase channels with those merchants (in-store, online, app, pickup, and delivery).\n- Buying eco-labeled or “sustainable” items from the excluded general retailers still earns the standard rate.\n- For 京东 marketplace orders, transactions processed by 京东 are treated as 京东 purchases and are excluded from the higher rate.\n- For EV charging, confirm the charging network on your receipt or session summary. Only sessions on 特斯拉超级充电站, ChargePoint, or EVgo qualify for the higher rate; all other networks do not qualify.\n\n## Examples\n- A $100 purchase at 天虹百货 earns 100 × $1.00 points (not the $5.00 rate).\n- An eco-friendly household item bought from 京东 earns the standard $1.00 point per dollar.\n- An EV charging session on a network other than 特斯拉超级充电站, ChargePoint, or EVgo will not earn the higher $5.00 points per dollar."
+      "content": "## What is excluded from the higher sustainability points rate on EcoCard\n\nThe following specific merchants do NOT earn the higher sustainability points rate (5 points per dollar) and instead earn the standard rate (1 point per dollar):\n\n### General Retailers (even for eco-friendly product purchases)\n- 天虹百货\n- 绿循生活集 (eco collection sold by 天虹百货)\n- Walmart\n- 京东\n\n### Thrift and Resale Markets\n- 只二二手时尚\n\n### Note on EV Charging\nEV charging only qualifies for green rewards when using one of our 3 certified partner charging networks: 特斯拉超级充电站, ChargePoint, or EVgo. Charging at any other network does not qualify.\n\n## Clarifications and tips\n- EcoCard purchases at the retailers listed above earn the standard rate of 1 point per dollar, not the higher 5 points per dollar.\n- The exclusion applies to all purchase channels with those merchants (in-store, online, app, pickup, and delivery).\n- Buying eco-labeled or “sustainable” items from the excluded general retailers still earns the standard rate.\n- For 京东 marketplace orders, transactions processed by 京东 are treated as 京东 purchases and are excluded from the higher rate.\n- For EV charging, confirm the charging network on your receipt or session summary. Only sessions on 特斯拉超级充电站, ChargePoint, or EVgo qualify for the higher rate; all other networks do not qualify.\n\n## Examples\n- A $100 purchase at 天虹百货 earns 100 × 1 point (not the 5-point rate).\n- An eco-friendly household item bought from 京东 earns the standard 1 point per dollar.\n- An EV charging session on a network other than 特斯拉超级充电站, ChargePoint, or EVgo will not earn the higher 5 points per dollar."
     },
     "doc_bank_accounts_bank_accounts_(general)_023": {
       "id": "doc_bank_accounts_bank_accounts_(general)_023",
