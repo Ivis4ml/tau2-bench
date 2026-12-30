@@ -1,6 +1,6 @@
 {
   "benchmark_version": "voice-v2-banking",
-  "revision": "banking-release-v1",
+  "revision": "banking-release-v1-kb-text-fixes",
   "mode": "voice",
   "task_subsets": {
     "banking_knowledge": {
@@ -17,27 +17,27 @@
     {
       "language": "es",
       "domain": "banking_knowledge",
-      "binding_revision": "fb6fe63bc5e0c40ca4ea40af9b49840507cd78118e3265e873401781454a441c"
+      "binding_revision": "c143e82338739346d09a4c9b9b7b0097090a14059c4a9e8dd5037140ed59fb6b"
     },
     {
       "language": "pt",
       "domain": "banking_knowledge",
-      "binding_revision": "c43b593f92739f6895fd7d0cae6ca58162b79ea001397b1c54468164f4cc5a46"
+      "binding_revision": "894bfe1d5245eedd747ce4c5385e5d9cb9959c919ad1b1a55310ae53f1949290"
     },
     {
       "language": "hi",
       "domain": "banking_knowledge",
-      "binding_revision": "2738ed649df360d4a7c2f7e224d23dc6674f5d9d7fde3844157ac5ad0d02f8f5"
+      "binding_revision": "5d1ce07e6dfa3964789f96f95c9adee4f8bc94c51753ce5888d38fc3197d514f"
     },
     {
       "language": "zh",
       "domain": "banking_knowledge",
-      "binding_revision": "f03cab00d095c2cc297e25050c2a5ab80c58973dd039bf609cdc780d0f200e90"
+      "binding_revision": "472e3b218f62b0b0d4503fcb1bf16870296481f94ac44061c19a187a0a0be91a"
     },
     {
       "language": "ko",
       "domain": "banking_knowledge",
-      "binding_revision": "b5bd40d7f95c9ba02b0d9c4ba74b6a41bbe75f4408a702101a790663b123d887"
+      "binding_revision": "6429290657586c3cda5a60ffbce10304031ed81c2f3b5443173d34c6a0d4302e"
     }
   ]
 }

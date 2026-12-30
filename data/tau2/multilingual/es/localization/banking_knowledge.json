@@ -33,7 +33,7 @@
         "id": "dependency:english_knowledge",
         "kind": "dependency",
         "source_path": "tau2/domains/banking_knowledge/documents",
-        "sha256": "5ee4def65430e90ff0231a158b0cac8d78bb1976cae0707ac8cafeb0520573fc"
+        "sha256": "379d467199d66b2e67b4acc8697cd8077e364e9165886ef5c4b53e370be366c2"
       },
       {
         "id": "dependency:policy:agentic_search.md",
