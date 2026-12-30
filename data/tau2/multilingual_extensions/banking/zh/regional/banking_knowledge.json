@@ -29295,11 +29295,11 @@
       "English KB remains unchanged. Banking USD amounts, financial rules and source clocks remain unchanged. Identity locale is the target language variety."
     ]
   },
-  "localization_map_sha256": "85820f72a0a8a93f1f18cf8d9928e524c1f25fdba6a6622bda2001131140cbdb",
+  "localization_map_sha256": "7e878e19208396029fe937c0ee930975aa1e8309bb777666b0fa23b3acdf0d28",
   "source_document_sha256": {
     "database": "a599015476a099e869131d790bede3f537a596ad16073999d0c13d66b553caf5",
     "tasks": "27276f76c2e605accf6009b6d9652af40e46c614d37b5b216d966425dfb1b14b",
-    "dependency:english_knowledge": "379d467199d66b2e67b4acc8697cd8077e364e9165886ef5c4b53e370be366c2",
+    "dependency:english_knowledge": "6bbb7bf133a37dcdbfd24df3b5000119abdbd2ec7260fdb3f0702c3e6423b758",
     "dependency:policy:agentic_search.md": "49047c7c48cc27dc869355926324b2acc3a3b8004add703af96cd62a60b51128",
     "dependency:policy:agentic_search_write.md": "7289767bd97bc6b71c179e1887508038de8637ecc3fd4246bda08309a8bbf96d",
     "dependency:policy:all_tools.md": "f7944956a2c463d9a5c5477a44e44e785acf0b6835b9d438bb091dd249da5e81",
@@ -29807,7 +29807,7 @@
   "caller_roles": null,
   "caller_identities": [],
   "airport_catalog_sha256": null,
-  "knowledge_base_sha256": "379d467199d66b2e67b4acc8697cd8077e364e9165886ef5c4b53e370be366c2",
+  "knowledge_base_sha256": "6bbb7bf133a37dcdbfd24df3b5000119abdbd2ec7260fdb3f0702c3e6423b758",
   "knowledge_document_overrides": {
     "doc_bank_accounts_bank_accounts_(general)_018": {
       "id": "doc_bank_accounts_bank_accounts_(general)_018",
