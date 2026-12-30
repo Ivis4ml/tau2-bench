@@ -4656,7 +4656,10 @@ class KnowledgeUserTools(ToolKitBase):
             "default": 1.0,  # 1% on other purchases
         },
         "Green Rewards Card": {
+            # "Green" and "Sustainable" are two names of one category
+            "Green": 3.0,
             "Sustainable": 3.0,  # 3% on sustainable/eco-friendly merchants
+            "Green/Sustainable": 3.0,
             "default": 1.0,  # 1% on other purchases
         },
         "Business Gold Rewards Card": {
@@ -4680,6 +4683,8 @@ class KnowledgeUserTools(ToolKitBase):
         # Effective rates: 5% green, 1% other
         "EcoCard": {
             "Green": 5.0,  # 5 pts × $0.01 = 5% equivalent on green purchases
+            "Sustainable": 5.0,  # same category as "Green"
+            "Green/Sustainable": 5.0,
             "default": 1.0,  # 1 pt × $0.01 = 1% equivalent on other purchases
         },
         "Crypto-Cash Back": {

@@ -2564,6 +2564,27 @@ class TestRequestHumanAgentTransfer:
 class TestSubmitTransaction:
     """Tests for submit_transaction and rewards calculation logic."""
 
+    @pytest.mark.parametrize("category", ["Green", "Sustainable", "Green/Sustainable"])
+    @pytest.mark.parametrize(
+        "card,points", [("EcoCard", 500), ("Green Rewards Card", 300)]
+    )
+    def test_green_and_sustainable_are_one_category(
+        self, environment: Environment, card, points, category
+    ):
+        resp = call(
+            environment,
+            "submit_transaction",
+            {
+                "user_id": "user_001",
+                "credit_card_type": card,
+                "merchant_name": "Solar Shop",
+                "amount": 100.00,
+                "category": category,
+            },
+            requestor="user",
+        )
+        assert f"Rewards Earned: {points} points" in resp.content
+
     def test_gold_card_default_rate(self, environment: Environment):
         """Gold Rewards Card: 2.5% on all purchases."""
         resp = call(
