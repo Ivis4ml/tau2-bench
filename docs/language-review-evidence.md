@@ -26,7 +26,7 @@ was approved on 2026-10-14. This approval is distinct from the historical
 receipt; no matching archived receipt is asserted or fabricated.
 
 After these approvals, text errors in the English banking knowledge documents
-were corrected. Each banking map records the digest of those documents, so the
+were corrected, and rules that differed between documents were unified. Each banking map records the digest of those documents, so the
 current banking maps have different digests. Only that recorded digest changed in
 the maps; their entries are the approved ones. The current banking maps have not
 been reviewed again, and no approval of them is claimed here.
